@@ -1,0 +1,6 @@
+{
+  "name": "SubStream AI",
+  "description": "Professional AI-powered subtitle generator that turns video and audio into perfect .srt files using Gemini's world-class speech recognition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

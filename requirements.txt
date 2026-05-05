@@ -1,0 +1,9 @@
+# Node.js Dependencies (for AI Studio Environment)
+@google/genai
+lucide-react
+motion
+clsx
+tailwind-merge
+react
+react-dom
+vite
